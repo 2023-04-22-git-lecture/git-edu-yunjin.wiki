@@ -1,0 +1,8 @@
+Welcome to the git-edu-yunjin wiki!
+
+# 프로젝트 소개
+
+# 프로젝트 안내
+
+# 기여자
+## yunjin
